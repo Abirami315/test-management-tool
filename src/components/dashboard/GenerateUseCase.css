@@ -1,0 +1,276 @@
+.usecase-page {
+  padding:30px;
+  min-height: 100vh;
+  box-sizing: border-box;
+  width:  65%;   
+  margin: 0; 
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+}
+
+.page-title {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.usecase-form-container {
+  background: white;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.full-width {
+  margin-top: 10px;
+  grid-column: span 2; 
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+}
+
+textarea {
+  min-height: 80px;
+}
+
+.primary-btn {
+  padding: 10px 18px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.primary-btn:hover {
+  background: #1e40af;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #fff;
+  width: 90%;            
+  max-width: 1200px;    
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.modal-content.short-modal {
+  background: #fff;
+  width: 85%;
+  max-width: 1100px;
+
+  max-height: 85vh;        /* keeps it short */
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.modal-body {
+  flex: 1;
+  overflow-y: auto;     /* ✅ single scroll */
+  min-height: 0; 
+  padding-right: 6px;
+}
+
+.close-btn {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+.button-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.modal-content.scrollable-modal {
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.added-usecase-card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+.modal-footer {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+/* Table scroll fix */
+.modal-content table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.modal-content table th,
+.modal-content table td {
+  padding: 8px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+/* Inputs inside table */
+.modal-content table input {
+  width: 100%;
+  padding: 6px;
+  box-sizing: border-box;
+}
+
+/* Added use case card spacing */
+.added-usecase-card {
+  margin-bottom: 20px;
+}
+.usecase-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.card-actions {
+  display: flex;
+  gap: 8px;
+  align-items:center;
+  margin-top: 6px;
+}
+
+.secondary-btn {
+  padding: 8px 14px;
+  background: #e5e7eb;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.secondary-btn:hover {
+  background: #d1d5db;
+}
+.modal-body p {
+  margin: 4px 0;
+  font-size: 14px;
+}
+.modal-body h4 {
+  margin-top: 14px;
+  margin-bottom: 6px;
+}
+
+.modal-body table {
+  margin-top: 8px;
+   max-height: 55vh;
+  overflow-y: auto;
+  display: block;
+}
+/* Keep Use Case meta vertical */
+.usecase-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* Make Add / Save buttons compact */
+.usecase-card-header .card-actions button {
+  width: auto;        
+  padding: 6px 12px;    
+  font-size: 13px;
+}
+
+/* Keep buttons side-by-side */
+.card-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+@media (max-width: 768px) {
+  .usecase-form-container {
+    margin: auto;
+  }
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  box-sizing: border-box;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.card-actions .primary-btn,
+.card-actions .secondary-btn {
+  height: 36px;          
+  padding: 0 14px;
+  font-size: 13px;
+  white-space: nowrap; 
+  display: flex;
+  align-items: center;
+}
+
+
+
+
+
